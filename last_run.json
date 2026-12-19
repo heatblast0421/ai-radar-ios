@@ -1,0 +1,373 @@
+{
+ "started_at": "2026-12-19T12:56:04Z",
+ "sources": [
+  {
+   "source": "hackernews",
+   "ok": true,
+   "fetched": 192,
+   "new": 1,
+   "updated": 35,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.4
+  },
+  {
+   "source": "openai-news",
+   "ok": true,
+   "fetched": 1481,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.4
+  },
+  {
+   "source": "google-deepmind",
+   "ok": true,
+   "fetched": 100,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.9
+  },
+  {
+   "source": "google-ai",
+   "ok": true,
+   "fetched": 20,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.2
+  },
+  {
+   "source": "google-research",
+   "ok": true,
+   "fetched": 100,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.4
+  },
+  {
+   "source": "huggingface-blog",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "source": "microsoft-research",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.4
+  },
+  {
+   "source": "nvidia-developer",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "source": "github-blog-ai",
+   "ok": true,
+   "fetched": 10,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.2
+  },
+  {
+   "source": "aws-ml",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "source": "cloudflare-ai",
+   "ok": true,
+   "fetched": 20,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.1
+  },
+  {
+   "source": "meta-engineering",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "source": "simonwillison",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "source": "latent-space",
+   "ok": true,
+   "fetched": 20,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.5
+  },
+  {
+   "source": "interconnects",
+   "ok": true,
+   "fetched": 20,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.2
+  },
+  {
+   "source": "raschka",
+   "ok": true,
+   "fetched": 20,
+   "new": 1,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.5
+  },
+  {
+   "source": "lilianweng",
+   "ok": true,
+   "fetched": 53,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.1
+  },
+  {
+   "source": "chiphuyen",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.3
+  },
+  {
+   "source": "eugeneyan",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "source": "lobsters-ai",
+   "ok": true,
+   "fetched": 25,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.2
+  },
+  {
+   "source": "techcrunch-ai",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "source": "venturebeat-ai",
+   "ok": false,
+   "error": "FetchError: HTTP 429 (rate limited / unavailable) for https://venturebeat.com/category/ai/feed/",
+   "seconds": 14.1
+  },
+  {
+   "source": "theverge-ai",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "source": "arstechnica-ai",
+   "ok": true,
+   "fetched": 20,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.3
+  },
+  {
+   "source": "mit-tech-review-ai",
+   "ok": true,
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "not_modified": true,
+   "notes": [
+    "not modified"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "source": "github-discovery",
+   "ok": true,
+   "fetched": 632,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [
+    "449 AI repos kept from 449 candidates"
+   ],
+   "seconds": 85.7
+  },
+  {
+   "source": "github-releases",
+   "ok": true,
+   "fetched": 111,
+   "new": 1,
+   "updated": 59,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 5.0
+  },
+  {
+   "source": "trendshift",
+   "ok": true,
+   "fetched": 53,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [
+    "53 repos listed, 2 new, 53 measured via GitHub API"
+   ],
+   "seconds": 8.1
+  },
+  {
+   "source": "github-trending",
+   "ok": true,
+   "fetched": 32,
+   "new": 0,
+   "updated": 0,
+   "not_modified": false,
+   "notes": [
+    "32 repos listed, 6 new, 32 measured via GitHub API"
+   ],
+   "seconds": 7.1
+  },
+  {
+   "source": "hf-papers",
+   "ok": true,
+   "fetched": 100,
+   "new": 0,
+   "updated": 21,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.2
+  },
+  {
+   "source": "hf-models",
+   "ok": true,
+   "fetched": 60,
+   "new": 2,
+   "updated": 50,
+   "not_modified": false,
+   "notes": [],
+   "seconds": 0.1
+  }
+ ],
+ "groups": [
+  "hackernews",
+  "rss_official",
+  "rss_engineering",
+  "rss_industry",
+  "github_discovery",
+  "github_releases",
+  "trending_pages",
+  "hf_papers",
+  "hf_models"
+ ],
+ "repos_scored": 2369,
+ "repo_items": 40,
+ "items_scored": 7799,
+ "stories_grouped": 10,
+ "llm": {
+  "quick": 18,
+  "deep": 2,
+  "calls": 6,
+  "stopped": "per-run budget reached",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "briefing": null,
+ "export": {
+  "items": 7293,
+  "pulse": 3461,
+  "research": 4822,
+  "lab": 945,
+  "industry": 913,
+  "repos": 2332
+ },
+ "finished_at": "2026-12-19T12:59:26Z",
+ "seconds": 201.9
+}
